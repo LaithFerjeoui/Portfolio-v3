@@ -77,12 +77,9 @@ export const experience = [
     title: "Senior Software Engineer · AI Engineer",
     period: "Present",
     description:
-      "Building agentic products. Nebula is an AI chief of staff for founders on the Claude Agent SDK, with a per-tenant business memory, live research, and a daily executive brief. Countrix is an AI accounting platform where Vera, its financial controller agent, categorizes transactions and learns each business.",
+      "Building agentic products, including Countrix, an AI accounting platform where Vera, its financial controller agent, categorizes transactions and learns each business.",
     technologies: ["Claude Agent SDK", "Python", "FastAPI", "Next.js", "PostgreSQL", "AWS"],
-    images: [
-      { src: "/p13.webp", alt: "Nebula" },
-      { src: "/p14.webp", alt: "Countrix" },
-    ],
+    images: [{ src: "/p14.webp", alt: "Countrix" }],
   },
   {
     company: "Tramite · Crealore",
@@ -122,17 +119,18 @@ export const experience = [
 ];
 
 export const projects = [
-  {
-    id: 13,
-    ai: true,
-    title: "Nebula · AI Chief of Staff",
-    des: "Nebula is an agentic business operating system for founders, built at HELO Solutions. Its agent, Agent X, runs on the Claude Agent SDK: it interviews the founder by voice or text, captures data from connected SaaS tools, and distills it into a per-tenant Business Memory, a truth layer of observations, claims with confidence and temporal validity, and materialized entities. On top of that memory it researches the web to fill gaps, recalls a tiered RAG knowledge corpus to ground every answer, and synthesizes a daily Executive Brief with ranked items, provenance, and suggested actions. Founders work with Agent X in Co-Work, a persisted, memory-grounded chat that can run live research and read connected sources, while governed steering rules let it learn from feedback only after the user confirms them. The platform is a React SPA on Cloudflare Pages talking to a multi-tenant FastAPI service on AWS, with Celery workers fed by a Postgres outbox for capture, ingestion, synthesis, and a sibling marketing service that drafts and publishes content.",
-    img: "/p13.webp",
-    videosrc: "/nebula.mp4",
-    iconLists: ["/re.svg", "/ts.svg", "/tail.svg", "/fastapi.svg", "/dock.svg"],
-    type: true,
-    link: "https://nebula.helosolutions.ai",
-  },
+  // Nebula is hidden: uncomment this entry to show it again.
+  // {
+  //   id: 13,
+  //   ai: true,
+  //   title: "Nebula · AI Chief of Staff",
+  //   des: "Nebula is an agentic business operating system for founders, built at HELO Solutions. Its agent, Agent X, runs on the Claude Agent SDK: it interviews the founder by voice or text, captures data from connected SaaS tools, and distills it into a per-tenant Business Memory, a truth layer of observations, claims with confidence and temporal validity, and materialized entities. On top of that memory it researches the web to fill gaps, recalls a tiered RAG knowledge corpus to ground every answer, and synthesizes a daily Executive Brief with ranked items, provenance, and suggested actions. Founders work with Agent X in Co-Work, a persisted, memory-grounded chat that can run live research and read connected sources, while governed steering rules let it learn from feedback only after the user confirms them. The platform is a React SPA on Cloudflare Pages talking to a multi-tenant FastAPI service on AWS, with Celery workers fed by a Postgres outbox for capture, ingestion, synthesis, and a sibling marketing service that drafts and publishes content.",
+  //   img: "/p13.webp",
+  //   videosrc: "/nebula-demo.mp4",
+  //   iconLists: ["/re.svg", "/ts.svg", "/tail.svg", "/fastapi.svg", "/dock.svg"],
+  //   type: true,
+  //   link: "https://nebula.helosolutions.ai",
+  // },
   {
     id: 11,
     ai: true,
